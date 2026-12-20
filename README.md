@@ -1,6 +1,6 @@
 # k-render-vulkan
 
-K1462 · 跨平台图形后端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1462 · 跨平台图形后端 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 跨平台 Vulkan 逻辑设备与队列族创建校验器，验证 API 版本(1.1..1.3)、队列数(1..8)、扩展子集与设备丢失保护。
 
@@ -11,7 +11,7 @@ K1462 · 跨平台图形后端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import render_vulkan;`：
 
 ```sh
-k add kense-labs/k-render-vulkan --version "^0.1.0"
+k add kense-labs/k-render-vulkan --version "^0.1.1"
 k lock
 k audit
 ```

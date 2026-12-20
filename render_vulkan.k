@@ -1,7 +1,7 @@
 namespace render_vulkan;
 
 import std;
-import .internal.core;
+import .internal.render_vulkan_core;
 
 struct VulkanDeviceSpec {
     api_major:     i64  = 1,
@@ -32,7 +32,7 @@ fn create_device(req: VulkanDeviceSpec&) -> VulkanDevice {
     if req.device_lost {
         return VulkanDevice { ok: false, rc: 1, .. };
     }
-    if !core::valid_vk_version(req.api_major, req.api_minor) {
+    if !render_vulkan_core::valid_vk_version(req.api_major, req.api_minor) {
         return VulkanDevice { ok: false, rc: 2, .. };
     }
     if req.queue_count <= 0 || req.queue_count > 8 {
@@ -45,6 +45,6 @@ fn create_device(req: VulkanDeviceSpec&) -> VulkanDevice {
         ok:                true,
         rc:                0,
         queue_count:       req.queue_count,
-        active_extensions: core::popcount8(req.enabled_ext),
+        active_extensions: render_vulkan_core::popcount8(req.enabled_ext),
     };
 }

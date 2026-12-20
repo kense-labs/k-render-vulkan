@@ -1,4 +1,4 @@
-namespace core;
+namespace render_vulkan_core;
 
 import std;
 

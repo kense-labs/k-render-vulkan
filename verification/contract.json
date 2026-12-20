@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 跨平台 Vulkan 逻辑设备与队列族创建校验器，验证 API 版本(1.1..1.3)、队列数(1..8)、扩展子集与设备丢失保护。",
+  "domain": "API 次版本(0..4)、队列数(0..9)、扩展掩码与设备丢失状态共 32 组验证。",
+  "mutant": [
+    "    if (req.enabled_ext & req.supported_ext) != req.enabled_ext {",
+    "    if (req.enabled_ext & req.supported_ext) == 0 && req.enabled_ext != 0 {"
+  ]
+}

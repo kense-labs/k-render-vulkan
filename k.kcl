@@ -1,6 +1,6 @@
 package {
     name = "render_vulkan"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1462 K 跨平台图形后端 (图形与媒体 / 渲染与后端)"

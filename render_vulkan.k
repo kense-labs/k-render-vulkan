@@ -19,7 +19,7 @@ struct VulkanDevice {
     active_extensions: i64  = 0,
 }
 
-fn vulkan_diagnostic(rc: i64) -> const u8[:] {
+inline fn vulkan_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "device_lost"; }
     if rc == 2 { return "unsupported_vulkan_api_version"; }
@@ -28,7 +28,7 @@ fn vulkan_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn create_device(req: VulkanDeviceSpec&) -> VulkanDevice {
+inline fn create_device(req: VulkanDeviceSpec&) -> VulkanDevice {
     if req.device_lost {
         return VulkanDevice { ok: false, rc: 1, .. };
     }
